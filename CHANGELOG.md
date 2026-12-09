@@ -1,4 +1,5 @@
 # Changelog
 
-## 0.4.0
-- vet improvements batch 3
+## Sprint 5022 (2026-12-09 07:35)
+- scratching post: payments service hardening
+- Retry policy aligned with platform defaults
